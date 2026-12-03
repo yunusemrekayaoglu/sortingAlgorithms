@@ -1,4 +1,34 @@
-# Sıralama (sorting) Algoritmaları
+# Sorting Algorithms (C++)
+
+**TR:** Yaygın sıralama algoritmalarının C++17 ile header-only uygulamaları ve adım adım açıklamaları.
+**EN:** Header-only C++17 implementations of common sorting algorithms with step-by-step explanations.
+
+> Durum / Status: eğitim amaçlı, tamamlanmış / educational, complete (2023).
+
+## İçerik / Algorithms
+Selection, Bubble, Insertion, Shell, Gnome, Shaker (Cocktail), Merge, Quick, Heap (v1 & v2), Counting.
+
+## Hızlı Başlangıç / Quick Start
+```bash
+cmake -S . -B build
+cmake --build build
+./build/sortingAlgorithms
+```
+Her algoritma ayrı bir `*.h` dosyasındadır; `main.cpp` içindeki ilgili örnek satırların yorumunu kaldırarak çalıştırın.
+Each algorithm lives in its own header; uncomment the matching example in `main.cpp`.
+
+## Teknoloji / Tech Stack
+C++17, CMake (>= 3.24).
+
+## Ekran Görüntüsü / Screenshot
+_TODO: örnek terminal çıktısı eklenecek / add a sample terminal output._
+
+## Lisans / License
+[MIT](LICENSE)
+
+---
+
+## Algoritma Açıklamaları / Algorithm Notes
 
 ## Neden Sıralama Algoritmaları?
 - Sıralama algoritmaları, verileri belirli bir kritere göre düzenleyen yöntemlerdir.
